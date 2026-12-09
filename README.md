@@ -35,22 +35,14 @@ Envirotyping-SOM/
 │   ├── raw/
 │   ├── processed/
 │   └── metadata/
-│
 ├── R_env/
 │   ├── 01_environmental_covariates.R
 │   ├── 02_spatial_imputation.R
 │   ├── 03_quality_control.R
-│  
-│   
-│
 ├── R_som/
 │   ├── 01_som_training.R
 │   ├── 02_som_plots.R
 │   ├── 03_som_characterization.R
-│
-│
-│
-│
 ├── figures/
 │
 └── reports/
