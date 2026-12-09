@@ -1,7 +1,7 @@
 # Envirotyping-SOM
 An R-based computational pipeline for environmental covariate collection, processing, quality control, and characterization of soybean growing environments using Self-Organizing Maps (SOM).
 
-Overview
+## Overview
 
 Environmental heterogeneity is an important driver of genotype-by-environment interaction (G×E) in soybean (Glycine max (L.) Merr.), influencing genotype performance, adaptation, and stability across growing conditions.
 
@@ -9,7 +9,7 @@ This repository provides a reproducible workflow for integrating agroclimatic, e
 
 The pipeline applies Self-Organizing Maps (SOM), an unsupervised machine learning approach, to identify patterns of environmental similarity, characterize environmental groups, and support the investigation of potential mega-environments within the target population of environments (TPE).
 
-Objectives
+## Objectives
 
 The main objectives of this repository are:
 
