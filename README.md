@@ -56,4 +56,3 @@ Envirotyping-SOM/
 └── reports/
 ```
 
-*The repository structure reflects the planned workflow. Scripts and analytical modules will be added as development progresses.*
