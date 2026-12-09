@@ -26,3 +26,35 @@ Train and evaluate alternative SOM architectures.
 Identify environmentally similar groups and characterize their environmental profiles.
 
 Support environmental stratification and subsequent genotype-by-environment interaction analyses.
+
+Environmental Data Sources
+
+Environmental data
+
+Source
+
+R function
+
+Daily agroclimatic variables
+
+NASA POWER
+
+EnvRtype::get_weather()
+
+Soil properties
+
+ISRIC SoilGrids 2.0
+
+EnvRtype::get_soil()
+
+Bioclimatic variables
+
+WorldClim
+
+EnvRtype::get_bioclim()
+
+Elevation
+
+Elevation dataset accessed through EnvRtype
+
+EnvRtype::get_elevation()
