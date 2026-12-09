@@ -27,34 +27,34 @@ Identify environmentally similar groups and characterize their environmental pro
 
 Support environmental stratification and subsequent genotype-by-environment interaction analyses.
 
-Environmental Data Sources
+## Repository Structure
 
-Environmental data
-
-Source
-
-R function
-
-Daily agroclimatic variables
-
-NASA POWER
-
-EnvRtype::get_weather()
-
-Soil properties
-
-ISRIC SoilGrids 2.0
-
-EnvRtype::get_soil()
-
-Bioclimatic variables
-
-WorldClim
-
-EnvRtype::get_bioclim()
-
-Elevation
-
-Elevation dataset accessed through EnvRtype
-
-EnvRtype::get_elevation()
+Soybean-Envirotyping-SOM/
+│
+├── README.md
+├── LICENSE
+├── renv.lock
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── metadata/
+│
+├── R/
+│   ├── 01_data_collection.R
+│   ├── 02_environmental_processing.R
+│   ├── 03_spatial_imputation.R
+│   ├── 04_quality_control.R
+│   └── 05_covariate_selection.R
+│
+├── SOM/
+│   ├── 01_input/
+│   ├── 02_training/
+│   ├── 03_validation/
+│   ├── 04_clustering/
+│   ├── 05_interpretation/
+│   └── 06_outputs/
+│
+├── figures/
+│
+└── reports/
