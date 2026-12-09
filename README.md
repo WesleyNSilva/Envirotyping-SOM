@@ -37,19 +37,19 @@ Envirotyping-SOM/
 │   └── metadata/
 │
 ├── R/
-│   ├── 01_data_collection.R
-│   ├── 02_environmental_processing.R
-│   ├── 03_spatial_imputation.R
-│   ├── 04_quality_control.R
-│   └── 05_covariate_selection.R
+│   ├── 01_environmental_covariates.R
+│   ├── 02_spatial_imputation.R
+│   ├── 03_quality_control.R
+│  
+│   
 │
 ├── SOM/
-│   ├── 01_input/
-│   ├── 02_training/
-│   ├── 03_validation/
-│   ├── 04_clustering/
-│   ├── 05_interpretation/
-│   └── 06_outputs/
+│   ├── 01_som_training.R
+│   ├── 02_som_plots.R
+│   ├── 03_som_characterization.R
+│
+│
+│
 │
 ├── figures/
 │
